@@ -1,0 +1,32 @@
+name: Watch
+
+# One issue while a job stays red or silent, or a key is missing, refused or about to expire:
+# https://github.com/emmettl/motionstudies/blob/main/docs/WATCH.md
+on:
+  schedule:
+    - cron: '19 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch
+
+jobs:
+  watch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # The keys live here. No deployment record for a check.
+    environment:
+      name: cloudflare
+      deployment: false
+    steps:
+      - uses: emmettl/motionstudies/.github/actions/watch@57cba59e95ff7df8cc163d823c808993d2ad78d3
+        with:
+          cloudflare-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          present: |
+            CLOUDFLARE_API_TOKEN=${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
