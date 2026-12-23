@@ -8,9 +8,8 @@ That framing turned out to be half right, and step 5b½ at the bottom says where
 what makes a rack a rack; the **Combinator** is what made a Reason patch playable, and it is here
 too now — four rotaries and four buttons that move any parameter of any module at once.
 
-The rack is releasable now: it is versioned `0.1.0`, the publish workflow carries it, and its
-first release is a one-time manual publish because trusted publishing cannot be configured
-for a name the registry has never seen — [PUBLISHING.md](PUBLISHING.md) has that. `0.1.0`
+The rack is published, at `0.2.0`, by the same workflow as the engine and the app —
+[PUBLISHING.md](PUBLISHING.md) has the steps. It is on `0.x`
 rather than `1.0.0` because the capability ledgers are complete and the API is tiered and
 pinned, but that surface still needs external use before its promises harden. The last format
 question has an answer: Audio Track stores placement in the patch and leaves PCM in host-owned

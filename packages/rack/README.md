@@ -3,7 +3,7 @@
 A modular synth rack: modules, cables between any of them, and one graph running at sample
 rate inside a single AudioWorklet.
 
-Versioned `0.1.0` rather than `1.0.0`, deliberately: the patch format is designed to be
+Versioned `0.2.0` rather than `1.0.0`, deliberately: the patch format is designed to be
 stable and is tested that way, but whether audio enters the document is still an open
 question, and it is the one that could still want a new shape in `Patch` rather than another
 optional field. See "The patch format is the part worth being stable about" below.
