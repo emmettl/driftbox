@@ -28,7 +28,7 @@ built it.
 |---|---|
 | [`@driftbox/engine`](https://www.npmjs.com/package/@driftbox/engine) | The synthesis and the sequencer. No React, no DOM — meant to be embedded. |
 | [`@driftbox/app`](https://www.npmjs.com/package/@driftbox/app) | This sequencer, as a runnable app. |
-| [`@driftbox/rack`](https://www.npmjs.com/package/@driftbox/rack) | The modular engine behind [`rack.html`](packages/app/rack.html), at `0.1.0`. On `0.x` deliberately, not because it is unfinished — see below. |
+| [`@driftbox/rack`](https://www.npmjs.com/package/@driftbox/rack) | The modular engine behind [`rack.html`](packages/app/rack.html), at `0.2.0`. On `0.x` deliberately, not because it is unfinished — see below. |
 
 The rack's version is the one thing worth reading twice. Its capability ledgers are complete
 and its public surface is tiered and pinned by a test, so it is supportable today. What is
@@ -130,7 +130,7 @@ confirmation without changing the base sound.
 Your work is saved as you go. **share** puts the whole song in a link, **save** and
 **load** move it to and from a file, and **reset** goes back to the shipped patterns.
 
-The engine and app are published at `0.6.0`. [docs/PUBLISHING.md](docs/PUBLISHING.md) has
+The engine and app are published at `0.7.0`. [docs/PUBLISHING.md](docs/PUBLISHING.md) has
 the release steps; nothing goes to npm without cutting a release on purpose.
 
 **Picking this up?** [ROADMAP.md](ROADMAP.md) has the current state, the decisions worth
